@@ -1,0 +1,23 @@
+name: Share run
+description: Share a gameplay run for replay and analysis
+title: "[Run] "
+labels: ["shared-run"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Shared runs are public and replayable. A recording contains
+        seed, inputs and telemetry only — no game assets.
+  - type: textarea
+    id: notes
+    attributes:
+      label: What should we look at in this run?
+    validations:
+      required: false
+  - type: textarea
+    id: run
+    attributes:
+      label: Run summary / recording
+      description: Paste the recording JSON, or drag the downloaded .json file here.
+    validations:
+      required: false
