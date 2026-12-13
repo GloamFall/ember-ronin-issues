@@ -1,0 +1,11 @@
+name: Feedback
+description: Something feels wrong, confusing, or could be better
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What would you change, and why?
+    validations:
+      required: true
