@@ -1,0 +1,30 @@
+name: Bug report
+description: Something in the game is broken or wrong
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. This repo is public; a shared recording
+        contains seed, inputs and telemetry only — no game assets.
+  - type: input
+    id: build
+    attributes:
+      label: Build
+      description: Build hash from the pause menu / recording.
+    validations:
+      required: false
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: run
+    attributes:
+      label: Run summary / recording
+      description: Paste the recording JSON, or drag the downloaded .json file here.
+    validations:
+      required: false
